@@ -2,4 +2,4 @@ For over ten years SANDAG and SanGIS have been working together through a Memora
 
 Additional products and services provided through this collaborative include GIS REST services for the most frequently downloaded layers from the RDW, additional services for layers used in the popular Parcel Lookup Tool, and an AGOL Open Data Hub site that includes data services, links to a wide range of web mapping applications, and contact information for SANDAG and SanGIS GIS Teams, and the regional GIS community.
 
-[SANDAG Interactive Map Gallery](https://sandag.maps.arcgis.com/home/webmap/embedGallery.html?displayapps=true&displayinline=true&group=5359b047e2da4e24a9b4a7fc2189619d)
+<iframe title="SANDAG Map Gallery" scrolling="no" frameborder="0" src="https://sandag.maps.arcgis.com/home/webmap/embedGallery.html?displayapps=true&displayinline=true&group=5359b047e2da4e24a9b4a7fc2189619d" style="width:960px; height:460px"></iframe>
