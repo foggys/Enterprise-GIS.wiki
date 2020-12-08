@@ -4,7 +4,7 @@ Additional products and services provided through this collaborative include GIS
 
 **Regional GIS Resources**
 
-[Regional GIS Data Warehouse](https://rdw.sandag.org)
-[RDW Public Facing GIS Server](https://gissd.sandag.org/rdw/rest/services)
-[Parcel Lookup Tool/Geographic Boundary Viewer](https://sdgis.sandag.org/)
-[San Diego Open GIS Data Portal](https://sdgis-sandag.opendata.arcgis.com/)
+* [Regional GIS Data Warehouse](https://rdw.sandag.org)
+* [RDW Public Facing GIS Server](https://gissd.sandag.org/rdw/rest/services)
+* [Parcel Lookup Tool/Geographic Boundary Viewer](https://sdgis.sandag.org/)
+* [San Diego Open GIS Data Portal](https://sdgis-sandag.opendata.arcgis.com/)
