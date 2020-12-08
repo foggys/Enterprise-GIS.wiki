@@ -12,4 +12,4 @@ Over the years SANDAG has maintained its stance on the cutting edge of GIS data 
 
 The GIS team, in partnership with the IT team, manages the hardware infrastructure that provides the underlying platform for GIS enterprise support. We manage two primary production GIS servers, a development server, a primary SQL database server, and our AGOL environment. This platform is connected by the SANDAG's network to allow for both seamless communication across the enterprise and the GIS team to balance the services that makeup the platform for SANDAG's GIS environment.
 
-
+![](https://gis.sandag.org/images/Database%20Server@3x.png)  ![](https://gis.sandag.org/images/NAS@3x.png)
